@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="neodatis/" kind="src" path="ComedorUNH/src"/>
+	<classpathentry kind="src" path="ComedorUNH/src/neodatis"/>
+	<classpathentry kind="src" path="ComedorUNH/test"/>
+	<classpathentry kind="lib" path="ComedorUNH/lib/neodatis-odb-1.9.30.689.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
